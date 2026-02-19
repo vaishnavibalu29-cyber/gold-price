@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Gold Price - US & India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gold Price Tracker</h1>
+        <p id="update-time">Loading time...</p>
+
+        <div class="price-grid">
+            <div class="card">
+                <h2>🇺🇸 USA</h2>
+                <div id="usa-price" class="price">--</div>
+                <p>USD per Ounce</p>
+            </div>
+
+            <div class="card">
+                <h2>🇮🇳 INDIA</h2>
+                <div id="india-price" class="price">--</div>
+                <p>INR per 10 Grams (24K)</p>
+            </div>
+        </div>
+        <button onclick="getGoldPrice()">Update Now</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
